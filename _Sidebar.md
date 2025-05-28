@@ -8,7 +8,8 @@
 </details>
 
 <details>
-  <summary><strong>📁 2. 기타 공유</strong></summary>
+  <summary><strong>📁 2. 프로젝트 진행</strong></summary>
 
-* Empty
+* [신규 기능 개발 플로우](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/2.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A7%84%ED%96%89-%7C-%EC%8B%A0%EA%B7%9C-%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EB%B0%9C-%ED%94%8C%EB%A1%9C%EC%9A%B0)
+* [🏄🏻 객체지향 생활 체조 원칙](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/2.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A7%84%ED%96%89-%7C-%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5-%EC%83%9D%ED%99%9C-%EC%B2%B4%EC%A1%B0-%EC%9B%90%EC%B9%99)
 </details>
