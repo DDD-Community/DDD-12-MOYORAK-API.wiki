@@ -1,2 +1,2 @@
 - [🔗 모여락 API 레포지토리 바로가기](https://github.com/DDD-Community/DDD-12-MOYORAK-API)
-- [🔗 모요락 ERD (비공개)](https://www.erdcloud.com/d/swKn2mjvMQDYTTWGB)
+- [🔗 모여락 ERD (비공개)](https://www.erdcloud.com/d/swKn2mjvMQDYTTWGB)
