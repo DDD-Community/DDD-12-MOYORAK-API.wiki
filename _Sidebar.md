@@ -20,7 +20,8 @@
 <details>
   <summary><strong>📁 3. 인프라 구성 및 클라우드 가이드</strong></summary>
 
-* [VPC 생성 방법](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B5%AC%EC%84%B1-%EB%B0%8F-%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-%EA%B0%80%EC%9D%B4%EB%93%9C-%7C-VPC-%EC%83%9D%EC%84%B1-%EB%B0%A9%EB%B2%95)
+* [1. VPC 생성 방법](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B5%AC%EC%84%B1-%EB%B0%8F-%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-%EA%B0%80%EC%9D%B4%EB%93%9C-%7C-VPC-%EC%83%9D%EC%84%B1-%EB%B0%A9%EB%B2%95)
+* [2. EC2 생성하기](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B5%AC%EC%84%B1-%EB%B0%8F-%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-%EA%B0%80%EC%9D%B4%EB%93%9C-%7C-EC2-%EC%83%9D%EC%84%B1%ED%95%98%EA%B8%B0)
 </details>
 
 <details>
