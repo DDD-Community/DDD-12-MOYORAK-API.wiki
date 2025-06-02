@@ -29,3 +29,9 @@
 
 * [정기회의1](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/3.-%ED%9A%8C%EC%9D%98-%7C-%EC%A0%95%EA%B8%B0%ED%9A%8C%EC%9D%98-1)
 </details>
+
+<details>
+  <summary><strong>📁 5. 지식 공유</strong></summary>
+
+* [ObjectUtils.isEmpty와 StringUtils.hasText의 차이](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%EC%A7%80%EC%8B%9D-%EA%B3%B5%EC%9C%A0-%7C-ObjectUtils.isEmpty%EC%99%80-StringUtils.hasText%EC%9D%98-%EC%B0%A8%EC%9D%B4)
+</details>
