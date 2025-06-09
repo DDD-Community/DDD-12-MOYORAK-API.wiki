@@ -20,10 +20,10 @@
 
 스프링에서 비동기 프로그래밍을 하는 경우에 Blocking I/O와 Non Blocking I/O가 있습니다.
 
-### RestClient + 기본 처리
+### RestClient + 비동기
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/a3b05e57-c135-47b8-b9a7-a832248e8589" alt="RestClient + 기본 처리" />
+  <img src="https://github.com/user-attachments/assets/a3b05e57-c135-47b8-b9a7-a832248e8589" alt="RestClient + 비동기" />
 </p>
 
 정말 심플하게 이해를 돕기 위해 그렸습니다...ㅎㅎ
