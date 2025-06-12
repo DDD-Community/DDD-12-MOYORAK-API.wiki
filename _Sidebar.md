@@ -33,7 +33,7 @@
 </details>
 
 <details>
-  <summary><strong>📁 5. 기술 기록</strong></summary>
+  <summary><strong>📁 5. 개발 기록</strong></summary>
 
 * [외부 API 사용 시 선택할 수 있는 전략 ‐ 카카오 API 사례 기반](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%EC%99%B8%EB%B6%80-API-%EC%82%AC%EC%9A%A9-%EC%8B%9C-%EC%84%A0%ED%83%9D%ED%95%A0-%EC%88%98-%EC%9E%88%EB%8A%94-%EC%A0%84%EB%9E%B5-%E2%80%90-%EC%B9%B4%EC%B9%B4%EC%98%A4-API-%EC%82%AC%EB%A1%80-%EA%B8%B0%EB%B0%98)
 </details>
