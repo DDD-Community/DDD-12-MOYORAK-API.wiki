@@ -43,4 +43,5 @@
 
 * [ObjectUtils.isEmpty와 StringUtils.hasText의 차이](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%EC%A7%80%EC%8B%9D-%EA%B3%B5%EC%9C%A0-%7C-ObjectUtils.isEmpty%EC%99%80-StringUtils.hasText%EC%9D%98-%EC%B0%A8%EC%9D%B4)
 * [CSRF(Cross‐Site Request Forgery)의 개념과, 방지 방법에 대하여](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%EC%A7%80%EC%8B%9D-%EA%B3%B5%EC%9C%A0-%7C-ObjectUtils.isEmpty%EC%99%80-StringUtils.hasText%EC%9D%98-%EC%B0%A8%EC%9D%B4)
+* [MySQL CHAR vs VARCHAR 차이점 정리](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/MySQL-CHAR-vs-VARCHAR-%EC%B0%A8%EC%9D%B4%EC%A0%90-%EC%A0%95%EB%A6%AC)
 </details>
