@@ -2,23 +2,23 @@
 
 |구분|상세|URI|
 |---|---|:---|
-|회원가입|계정 선택|[GET] /oauth2/authorization/google|
-| |회사 이름 검색하기|[GET] /api/companies?name=%s|
-| |팀 검색|[GET] /api/companies?company-id=%dname=%s|
-| |회원가입 (회원 정보 저장)|[POST] /api/auth/sing-up|
-| |구글 연동 해제| |
-|마이|혼밥 모드 ON/OFF|[PUT] /api/me/meal/alone|
-| |알러지, 비선호 음식 수정|[PUT] /api/me/meal/tags|
-| |로그아웃|[POST] /api/auth/sign-out|
-| |탈퇴|[DELETE] /api/auth/account|
-|리뷰|리뷰 작성하기|[POST] /api/teams/{team-id}/restaurants/{restaurant-id}/reviews|
-| |리뷰 조회하기|[GET] /api/teams/{team-id}/restaurants/{restaurant-id}/reviews|
-| |리뷰 상세 조회| |
-| |리뷰 수정|[PUT] /api/teams/{team-id}/restaurants/{restaurant-id}/reviews/{review-id}|
-| |리뷰 삭제|[DELETE] /api/teams/{team-id}/restaurants/{restaurant-id}/reviews/{review-id}|
-| |리뷰 등록|[POST] /api/teams/{team-id}/restaurants/{restaurant-id}/reviews|
-|기타|이미지 등록을 위한 URL 발급|[GET] /api/images/uri|
-| |이미지 삭제|[DELETE] `/api/images`|
+|[회원가입](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%5BAPI-%EB%AA%85%EC%84%B8%EC%84%9C%5D-%EC%9D%B4%EC%A7%84%EC%A3%BC#1-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)|[계정 선택](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%5BAPI-%EB%AA%85%EC%84%B8%EC%84%9C%5D-%EC%9D%B4%EC%A7%84%EC%A3%BC#1-1-%EA%B3%84%EC%A0%95-%EC%84%A0%ED%83%9D)|[GET] /oauth2/authorization/google|
+| |[회사 이름 검색하기](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%5BAPI-%EB%AA%85%EC%84%B8%EC%84%9C%5D-%EC%9D%B4%EC%A7%84%EC%A3%BC#1-2-%ED%9A%8C%EC%82%AC-%EC%9D%B4%EB%A6%84-%EA%B2%80%EC%83%89%ED%95%98%EA%B8%B0)|[GET] /api/companies?name=%s|
+| |[팀 검색](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%5BAPI-%EB%AA%85%EC%84%B8%EC%84%9C%5D-%EC%9D%B4%EC%A7%84%EC%A3%BC#1-3-%ED%8C%80-%EA%B2%80%EC%83%89)|[GET] /api/companies?company-id=%dname=%s|
+| |[회원가입 (회원 정보 저장)](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%5BAPI-%EB%AA%85%EC%84%B8%EC%84%9C%5D-%EC%9D%B4%EC%A7%84%EC%A3%BC#1-3-%ED%8C%80-%EA%B2%80%EC%83%89)|[POST] /api/auth/sing-up|
+| |[구글 연동 해제](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%5BAPI-%EB%AA%85%EC%84%B8%EC%84%9C%5D-%EC%9D%B4%EC%A7%84%EC%A3%BC#1-5-%EA%B5%AC%EA%B8%80-%EC%97%B0%EB%8F%99-%ED%95%B4%EC%A0%9C)| |
+|[마이](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%5BAPI-%EB%AA%85%EC%84%B8%EC%84%9C%5D-%EC%9D%B4%EC%A7%84%EC%A3%BC#2-%EB%A7%88%EC%9D%B4)|[혼밥 모드 ON/OFF](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%5BAPI-%EB%AA%85%EC%84%B8%EC%84%9C%5D-%EC%9D%B4%EC%A7%84%EC%A3%BC#2-1-%ED%98%BC%EB%B0%A5-%EB%AA%A8%EB%93%9C-onoff)|[PUT] /api/me/meal/alone|
+| |[알러지, 비선호 음식 수정](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%5BAPI-%EB%AA%85%EC%84%B8%EC%84%9C%5D-%EC%9D%B4%EC%A7%84%EC%A3%BC#2-2-%EC%95%8C%EB%9F%AC%EC%A7%80-%EB%B9%84%EC%84%A0%ED%98%B8-%EC%9D%8C%EC%8B%9D-%EC%88%98%EC%A0%95)|[PUT] /api/me/meal/tags|
+| |[로그아웃](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%5BAPI-%EB%AA%85%EC%84%B8%EC%84%9C%5D-%EC%9D%B4%EC%A7%84%EC%A3%BC#2-3-%EB%A1%9C%EA%B7%B8%EC%95%84%EC%9B%83)|[POST] /api/auth/sign-out|
+| |[탈퇴](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%5BAPI-%EB%AA%85%EC%84%B8%EC%84%9C%5D-%EC%9D%B4%EC%A7%84%EC%A3%BC#2-3-%ED%83%88%ED%87%B4)|[DELETE] /api/auth/account|
+|[리뷰](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%5BAPI-%EB%AA%85%EC%84%B8%EC%84%9C%5D-%EC%9D%B4%EC%A7%84%EC%A3%BC#3-%EB%A6%AC%EB%B7%B0)|[리뷰 작성하기](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%5BAPI-%EB%AA%85%EC%84%B8%EC%84%9C%5D-%EC%9D%B4%EC%A7%84%EC%A3%BC#3-1-%EB%A6%AC%EB%B7%B0-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)|[POST] /api/teams/{team-id}/restaurants/{restaurant-id}/reviews|
+| |[리뷰 조회하기](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%5BAPI-%EB%AA%85%EC%84%B8%EC%84%9C%5D-%EC%9D%B4%EC%A7%84%EC%A3%BC#3-2-%EB%A6%AC%EB%B7%B0-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)|[GET] /api/teams/{team-id}/restaurants/{restaurant-id}/reviews|
+| |[리뷰 상세 조회](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%5BAPI-%EB%AA%85%EC%84%B8%EC%84%9C%5D-%EC%9D%B4%EC%A7%84%EC%A3%BC#3-3-%EB%A6%AC%EB%B7%B0-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C)| |
+| |[리뷰 수정](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%5BAPI-%EB%AA%85%EC%84%B8%EC%84%9C%5D-%EC%9D%B4%EC%A7%84%EC%A3%BC#3-4-%EB%A6%AC%EB%B7%B0-%EC%88%98%EC%A0%95)|[PUT] /api/teams/{team-id}/restaurants/{restaurant-id}/reviews/{review-id}|
+| |[리뷰 삭제](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%5BAPI-%EB%AA%85%EC%84%B8%EC%84%9C%5D-%EC%9D%B4%EC%A7%84%EC%A3%BC#3-4-%EB%A6%AC%EB%B7%B0-%EC%82%AD%EC%A0%9C)|[DELETE] /api/teams/{team-id}/restaurants/{restaurant-id}/reviews/{review-id}|
+| |[리뷰 등록](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%5BAPI-%EB%AA%85%EC%84%B8%EC%84%9C%5D-%EC%9D%B4%EC%A7%84%EC%A3%BC#3-5-%EB%A6%AC%EB%B7%B0-%EB%93%B1%EB%A1%9D)|[POST] /api/teams/{team-id}/restaurants/{restaurant-id}/reviews|
+|[기타](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%5BAPI-%EB%AA%85%EC%84%B8%EC%84%9C%5D-%EC%9D%B4%EC%A7%84%EC%A3%BC#4-%EA%B8%B0%ED%83%80)|[이미지 등록을 위한 URL 발급](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%5BAPI-%EB%AA%85%EC%84%B8%EC%84%9C%5D-%EC%9D%B4%EC%A7%84%EC%A3%BC#4-1-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EB%93%B1%EB%A1%9D%EC%9D%84-%EC%9C%84%ED%95%9C-url-%EB%B0%9C%EA%B8%89)|[GET] /api/images/uri|
+| |[이미지 삭제](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%5BAPI-%EB%AA%85%EC%84%B8%EC%84%9C%5D-%EC%9D%B4%EC%A7%84%EC%A3%BC#4-2-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%82%AD%EC%A0%9C)|[DELETE] `/api/images`|
 
 
 # 1. 회원가입
