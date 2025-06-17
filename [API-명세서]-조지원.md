@@ -26,13 +26,13 @@
 ## 팟 정산
 | 메서드 | 경로 | 설명 |
 |--------|------------------------|-------------------------------|
-`POST`| |정산 만들기
-`POST`| |정산 요청하기
-`PUT`| |정산 확정하기
+`POST`| `/api/teams/{teamId}/parties/{partyId}/settlements` |정산 만들기
+`POST`| `/api/teams/{teamId}/parties/{partyId}/settlements/{settlementId}/shares`  |정산 요청하기
+`PUT`| `/api/teams/{teamId}/parties/{partyId}/settlements/{settlementId}` |정산 완료하기
 
 
 ## 소식
 | 메서드 | 경로 | 설명 |
 |--------|------------------------|-------------------------------|
-`POST` | |소식 전송
-`GET` | |소식 전체 조회
+`POST` | `/api/notices` |소식 전송
+`GET` |  `/api/notices` |소식 전체 조회
