@@ -44,4 +44,5 @@
 * [ObjectUtils.isEmpty와 StringUtils.hasText의 차이](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%EC%A7%80%EC%8B%9D-%EA%B3%B5%EC%9C%A0-%7C-ObjectUtils.isEmpty%EC%99%80-StringUtils.hasText%EC%9D%98-%EC%B0%A8%EC%9D%B4)
 * [CSRF(Cross‐Site Request Forgery)의 개념과, 방지 방법에 대하여](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%EC%A7%80%EC%8B%9D-%EA%B3%B5%EC%9C%A0-%7C-ObjectUtils.isEmpty%EC%99%80-StringUtils.hasText%EC%9D%98-%EC%B0%A8%EC%9D%B4)
 * [MySQL CHAR vs VARCHAR 차이점 정리](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/MySQL-CHAR-vs-VARCHAR-%EC%B0%A8%EC%9D%B4%EC%A0%90-%EC%A0%95%EB%A6%AC)
+* [포매터 신경 더 이상 쓰지 않아도 되는, Spotless Git Hook pre commit 적용하기](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%ED%8F%AC%EB%A7%A4%ED%84%B0-%EC%8B%A0%EA%B2%BD-%EB%8D%94-%EC%9D%B4%EC%83%81-%EC%93%B0%EC%A7%80-%EC%95%8A%EC%95%84%EB%8F%84-%EB%90%98%EB%8A%94,-Spotless---Git-Hook-pre-commit-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
 </details>
