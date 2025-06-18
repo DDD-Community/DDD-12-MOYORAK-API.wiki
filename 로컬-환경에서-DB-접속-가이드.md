@@ -66,7 +66,7 @@ ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQC3...Q== your_email@example.com
 
 ---
 
-## 3. SSH 터널링 설정
+# 3. SSH 터널링 설정
 ### 🔧 DBeaver 기준
 <img width="473" alt="image" src="https://github.com/user-attachments/assets/61342856-be14-474b-a979-c27260c3499e" />
 
