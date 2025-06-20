@@ -19,7 +19,7 @@
 <img width="799" alt="image" src="https://github.com/user-attachments/assets/7d4b2665-b0bb-4c0f-ae21-832f954c1fdd" />
 - [ Environment secrets ] -> [ IP 항목 수정 ]
 
-## 1-1. GitHub Actions 파이프라인 실행
+## 1-2. GitHub Actions 파이프라인 실행
 <img width="946" alt="image" src="https://github.com/user-attachments/assets/fa967f1e-3c83-4707-bd38-2415f022901a" />
 
 `Add My IP And Port to Inbound Rules` 파이프라인 실행하게 되면, <br />
@@ -33,7 +33,14 @@
 |유효성 검사|IP 형식이 아니거나, 허용 포트 외의 포트가 입력되면 실패됩니다.|
 |🚨중복 등록|현재 중복 등록 방지 로직에 오류가 존재합니다.|
 
-## 1-2. 인바운드 규칙 자동 정리
+## 1-3. 워크플로우 실행 승인
+<img width="1002" alt="image" src="https://github.com/user-attachments/assets/fa35c8f2-76a4-4ab0-80e2-64c743f67518" />
+본인이 실행한 워크플로우는 본인이 직접 승인을 해 주어야 합니다.
+
+<img width="634" alt="image" src="https://github.com/user-attachments/assets/be24bcee-60dd-4a13-9cd8-c624b95eb0bd" />
+승인 후, [ Approve and deploy ]
+
+## 1-4. 인바운드 규칙 자동 정리
 - ❗️ 보안을 위하여 등록된 인바운드 규칙은 매일 0시와 12시를 기준으로 제거 됩니다.
 - 필요한 경우 다시 파이프라인을 실행하여 인바운드 규칙을 추가해주세요.
 
