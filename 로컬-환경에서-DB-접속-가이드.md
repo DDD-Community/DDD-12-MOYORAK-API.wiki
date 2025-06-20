@@ -8,19 +8,28 @@
 * 따라서 Public Subnet의 EC2를 통해서만 접근이 가능하기에,<br/>
   EC2에 인바운드 규칙을 추가해주어야 합니다.
 
+> ❗️ 변경사항 <br/>
+> 직접 입력하게 되면 로그에 IP가 출력되는 문제점으로 인하여<br/>
+> 기존 IP 입력 방식에서, 환경 시크릿으로 변경하였습니다.
+
+## 1-1. IP 설정
+<img width="1252" alt="image" src="https://github.com/user-attachments/assets/78ee971d-24c3-4ac3-8518-a21f4bdb1485" />
+- [ Settings ] -> [ Code and automation, Environments ] -> [ 본인 이름으로 된 설정 ]
+
+<img width="799" alt="image" src="https://github.com/user-attachments/assets/7d4b2665-b0bb-4c0f-ae21-832f954c1fdd" />
+- [ Environment secrets ] -> [ IP 항목 수정 ]
+
 ## 1-1. GitHub Actions 파이프라인 실행
-<img width="765" alt="image" src="https://github.com/user-attachments/assets/369cdade-306a-4732-9024-24265ec1be53" />
+<img width="946" alt="image" src="https://github.com/user-attachments/assets/fa967f1e-3c83-4707-bd38-2415f022901a" />
 
 `Add My IP And Port to Inbound Rules` 파이프라인 실행하게 되면, <br />
 사용자가 입력한 IP와 포트 기반으로 인바운드 규칙이 추가되게 됩니다.
-
-<img width="1068" alt="image" src="https://github.com/user-attachments/assets/db7148f4-256a-4a4a-98b6-3806662bf5df" />
 
 ### ⚠️ 실행 전 유의사항
 |항목|설명|
 |---|---|
 |IP 주소|[https://checkip.amazonaws.com/](https://checkip.amazonaws.com/)를 통해 본인의 퍼블릭 IP를 확인하고 입력합니다.|
-|허용 포트|`80`과 `3306`만 입력 가능합니다.|
+|허용 포트|`80`과 `22`만 입력 가능합니다.|
 |유효성 검사|IP 형식이 아니거나, 허용 포트 외의 포트가 입력되면 실패됩니다.|
 |🚨중복 등록|현재 중복 등록 방지 로직에 오류가 존재합니다.|
 
