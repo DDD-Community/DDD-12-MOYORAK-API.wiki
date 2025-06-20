@@ -17,9 +17,8 @@
 * [신규 기능 개발 플로우](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/2.-%EA%B0%9C%EB%B0%9C-%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8-%7C-%EC%8B%A0%EA%B7%9C-%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EB%B0%9C-%ED%94%8C%EB%A1%9C%EC%9A%B0)
 * [🏄🏻 객체지향 생활 체조 원칙](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/2.-%EA%B0%9C%EB%B0%9C-%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8-%7C-%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5-%EC%83%9D%ED%99%9C-%EC%B2%B4%EC%A1%B0-%EC%9B%90%EC%B9%99)
 * [로컬 환경에서 DB 접속 가이드](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%EB%A1%9C%EC%BB%AC-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-DB-%EC%A0%91%EC%86%8D-%EA%B0%80%EC%9D%B4%EB%93%9C)
-</details>
 * [API 예상 명세서](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%5BAPI-%EB%AA%85%EC%84%B8%EC%84%9C%5D-%ED%86%B5%ED%95%A9)
-
+</details>
 <details>
   <summary><strong>📁 3. 인프라 구성 및 클라우드 가이드</strong></summary>
 
