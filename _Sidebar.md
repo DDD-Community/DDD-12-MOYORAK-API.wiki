@@ -33,7 +33,7 @@
 * [정기회의3](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%EC%A0%95%EA%B8%B0%ED%9A%8C%EC%9D%98-3)
 * [정기회의4](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%EC%A0%95%EA%B8%B0%ED%9A%8C%EC%9D%98-4)
 * [정기회의5](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%EC%A0%95%EA%B8%B0%ED%9A%8C%EC%9D%98-5)
-* [정기회의5](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%EC%A0%95%EA%B8%B0%ED%9A%8C%EC%9D%98-6)
+* [정기회의6](https://github.com/DDD-Community/DDD-12-MOYORAK-API/wiki/%EC%A0%95%EA%B8%B0%ED%9A%8C%EC%9D%98-6)
 </details>
 
 <details>
